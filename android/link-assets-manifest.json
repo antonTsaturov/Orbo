@@ -1,0 +1,21 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Astro.ttf",
+      "sha1": "40b003a958dc9c11e26beb2ee631e129878bd59d"
+    },
+    {
+      "path": "assets/fonts/Evolve.otf",
+      "sha1": "eea08b5065cd52aea23750a7e7828250ab455386"
+    },
+    {
+      "path": "assets/fonts/Helmet.ttf",
+      "sha1": "3db82e47f3d068c5657fab37ad9b1101c2f90082"
+    },
+    {
+      "path": "assets/fonts/Toxigen.otf",
+      "sha1": "05e7225bfd3ca80d06c5d689d68e252f46eddac5"
+    }
+  ]
+}
